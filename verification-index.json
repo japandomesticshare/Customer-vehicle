@@ -2,9 +2,12 @@
   {
     "chassis": "MH55S-943125",
     "dealerHash": "ef870523a4e7c15780f2f97c3b6084f71269e5b3160379e0f823ebcf9035dc81",
-    "profile": "japanussauctionjapanxlmgktdukirsuzuki-wagon-r-335678-wvbq/",
-    "slug": "japanussauctionjapanxlmgktdukirsuzuki-wagon-r-335678-wvbq",
-    "expiry": 1800940317453,
-    "created": 1798348318550
+    "auctionDealerHash": "ef870523a4e7c15780f2f97c3b6084f71269e5b3160379e0f823ebcf9035dc81",
+    "inspectionDealerHash": "e4d9c0581735386c5038e266ef8088c12ed36d1a8e8300d6a89c18ed0d607283",
+    "inspectionPdf": "japanussauctionjapanxlmgktdukirsuzuki-wagon-r-335678-wvbq-zm-lbp5/inspection.pdf",
+    "profile": "japanussauctionjapanxlmgktdukirsuzuki-wagon-r-335678-wvbq-zm-lbp5/",
+    "slug": "japanussauctionjapanxlmgktdukirsuzuki-wagon-r-335678-wvbq-zm-lbp5",
+    "expiry": 1800989786338,
+    "created": 1798397786366
   }
 ]
